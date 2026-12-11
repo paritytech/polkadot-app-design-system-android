@@ -14,7 +14,7 @@ class BerlinDayPalette : PolkadotColorsPalette() {
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire800,
             topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
-            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise600
+            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise700
         ),
         fg = Avatar.Fg(
             amethyst = PolkadotColorsPrimitives.AdvancedAmethystAmethyst100,
@@ -25,12 +25,12 @@ class BerlinDayPalette : PolkadotColorsPalette() {
             pearl = PolkadotColorsPrimitives.AdvancedPearlPearl200,
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby100,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire100,
-            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
+            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
             turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise100
         )
     )
     override val bg = Bg(
-        accent = PolkadotColorsPrimitives.BlueBlue500,
+        accent = PolkadotColorsPrimitives.BlueBlue600,
         action = Bg.Action(
             active = PolkadotColorsPrimitives.ZincZinc200,
             disabled = PolkadotColorsPrimitives.ZincZinc200,
@@ -79,9 +79,9 @@ class BerlinDayPalette : PolkadotColorsPalette() {
     )
     override val fg = Fg(
         disabled = PolkadotColorsPrimitives.ZincZinc400,
-        error = PolkadotColorsPrimitives.RedRed600,
-        link = PolkadotColorsPrimitives.BlueBlue600,
-        linkHover = PolkadotColorsPrimitives.BlueBlue500,
+        error = PolkadotColorsPrimitives.RedRed700,
+        link = PolkadotColorsPrimitives.BlueBlue700,
+        linkHover = PolkadotColorsPrimitives.BlueBlue800,
         primary = PolkadotColorsPrimitives.ZincZinc950,
         primaryInverted = PolkadotColorsPrimitives.ZincZinc100,
         secondary = PolkadotColorsPrimitives.ZincZinc600,
@@ -89,10 +89,10 @@ class BerlinDayPalette : PolkadotColorsPalette() {
         secondaryInverted = PolkadotColorsPrimitives.ZincZinc400,
         secondaryInvertedHover = PolkadotColorsPrimitives.NeutralNeutral150,
         staticWhite = PolkadotColorsPrimitives.NeutralWhite,
-        success = PolkadotColorsPrimitives.GreenGreen600,
+        success = PolkadotColorsPrimitives.GreenGreen700,
         tertiary = PolkadotColorsPrimitives.ZincZinc400,
-        tertiaryInverted = PolkadotColorsPrimitives.ZincZinc600,
-        warning = PolkadotColorsPrimitives.AmberAmber600
+        tertiaryInverted = PolkadotColorsPrimitives.ZincZinc500,
+        warning = PolkadotColorsPrimitives.AmberAmber800
     )
     override val focus = Focus(
         error = PolkadotColorsPrimitives.AlphaRedRedAlpha24,
@@ -112,8 +112,8 @@ class BerlinDayPalette : PolkadotColorsPalette() {
         primary = PolkadotColorsPrimitives.ZincZinc150,
         primaryInverted = PolkadotColorsPrimitives.ZincZinc800,
         secondary = PolkadotColorsPrimitives.ZincZinc150,
-        success = PolkadotColorsPrimitives.GreenGreen500,
-        tertiary = PolkadotColorsPrimitives.ZincZinc300,
-        warning = PolkadotColorsPrimitives.AmberAmber500
+        success = PolkadotColorsPrimitives.GreenGreen700,
+        tertiary = PolkadotColorsPrimitives.ZincZinc400,
+        warning = PolkadotColorsPrimitives.AmberAmber700
     )
 }

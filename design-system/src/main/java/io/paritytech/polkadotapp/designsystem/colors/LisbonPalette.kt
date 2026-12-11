@@ -14,7 +14,7 @@ class LisbonPalette : PolkadotColorsPalette() {
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire800,
             topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
-            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise600
+            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise700
         ),
         fg = Avatar.Fg(
             amethyst = PolkadotColorsPrimitives.AdvancedAmethystAmethyst100,
@@ -25,17 +25,17 @@ class LisbonPalette : PolkadotColorsPalette() {
             pearl = PolkadotColorsPrimitives.AdvancedPearlPearl200,
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby100,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire100,
-            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
+            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
             turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise100
         )
     )
     override val bg = Bg(
-        accent = PolkadotColorsPrimitives.BlueBlue500,
+        accent = PolkadotColorsPrimitives.BlueBlue600,
         action = Bg.Action(
             active = PolkadotColorsPrimitives.ZincZinc200,
             disabled = PolkadotColorsPrimitives.AdvancedTopazTopaz200,
             error = PolkadotColorsPrimitives.RedRed200,
-            primary = PolkadotColorsPrimitives.AdvancedTopazTopaz500,
+            primary = PolkadotColorsPrimitives.AdvancedTopazTopaz700,
             primaryHover = PolkadotColorsPrimitives.ZincZinc850,
             primaryInverted = PolkadotColorsPrimitives.NeutralWhite,
             primaryInvertedHover = PolkadotColorsPrimitives.ZincZinc100,
@@ -49,7 +49,7 @@ class LisbonPalette : PolkadotColorsPalette() {
             tertiaryInvertedHover = PolkadotColorsPrimitives.ZincZinc600
         ),
         illustration = Bg.Illustration(
-            dark = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
+            dark = PolkadotColorsPrimitives.AdvancedTopazTopaz700,
             darkMuted = PolkadotColorsPrimitives.AdvancedTopazTopaz300,
             light = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
             lightMuted = PolkadotColorsPrimitives.AdvancedTopazTopaz100
@@ -73,13 +73,13 @@ class LisbonPalette : PolkadotColorsPalette() {
             containerInverted = PolkadotColorsPrimitives.AdvancedTopazTopaz700,
             main = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
             nested = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
-            nestedInverted = PolkadotColorsPrimitives.AdvancedTopazTopaz500,
+            nestedInverted = PolkadotColorsPrimitives.AdvancedTopazTopaz800,
             overlay = PolkadotColorsPrimitives.AlphaBlackBlackAlpha48
         )
     )
     override val fg = Fg(
         disabled = PolkadotColorsPrimitives.AdvancedTopazTopaz400,
-        error = PolkadotColorsPrimitives.RedRed600,
+        error = PolkadotColorsPrimitives.RedRed700,
         link = PolkadotColorsPrimitives.AdvancedTopazTopaz700,
         linkHover = PolkadotColorsPrimitives.AdvancedTopazTopaz800,
         primary = PolkadotColorsPrimitives.AdvancedTopazTopaz900,
@@ -89,10 +89,10 @@ class LisbonPalette : PolkadotColorsPalette() {
         secondaryInverted = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
         secondaryInvertedHover = PolkadotColorsPrimitives.NeutralNeutral150,
         staticWhite = PolkadotColorsPrimitives.NeutralWhite,
-        success = PolkadotColorsPrimitives.GreenGreen600,
+        success = PolkadotColorsPrimitives.GreenGreen800,
         tertiary = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
         tertiaryInverted = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
-        warning = PolkadotColorsPrimitives.AmberAmber600
+        warning = PolkadotColorsPrimitives.AmberAmber800
     )
     override val focus = Focus(
         error = PolkadotColorsPrimitives.AlphaRedRedAlpha24,
@@ -112,8 +112,8 @@ class LisbonPalette : PolkadotColorsPalette() {
         primary = PolkadotColorsPrimitives.AdvancedTopazTopaz200,
         primaryInverted = PolkadotColorsPrimitives.ZincZinc800,
         secondary = PolkadotColorsPrimitives.AdvancedTopazTopaz300,
-        success = PolkadotColorsPrimitives.GreenGreen500,
-        tertiary = PolkadotColorsPrimitives.AdvancedTopazTopaz400,
-        warning = PolkadotColorsPrimitives.AmberAmber500
+        success = PolkadotColorsPrimitives.GreenGreen700,
+        tertiary = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
+        warning = PolkadotColorsPrimitives.AmberAmber700
     )
 }

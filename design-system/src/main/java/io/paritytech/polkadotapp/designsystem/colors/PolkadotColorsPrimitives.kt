@@ -53,6 +53,7 @@ internal object PolkadotColorsPrimitives {
     val AdvancedTopazTopaz950 = Color(0xFF240A02)
     val AdvancedTurquoiseTurquoise100 = Color(0xFFCFFAFE)
     val AdvancedTurquoiseTurquoise600 = Color(0xFF0891B2)
+    val AdvancedTurquoiseTurquoise700 = Color(0xFF0E7490)
     val AlphaBlackBlackAlpha0 = Color(0x00000000)
     val AlphaBlackBlackAlpha24 = Color(0x3D000000)
     val AlphaBlackBlackAlpha48 = Color(0x7A000000)

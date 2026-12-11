@@ -14,7 +14,7 @@ class BerlinNightPalette : PolkadotColorsPalette() {
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire800,
             topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
-            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise600
+            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise700
         ),
         fg = Avatar.Fg(
             amethyst = PolkadotColorsPrimitives.AdvancedAmethystAmethyst100,
@@ -25,7 +25,7 @@ class BerlinNightPalette : PolkadotColorsPalette() {
             pearl = PolkadotColorsPrimitives.AdvancedPearlPearl200,
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby100,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire100,
-            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
+            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
             turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise100
         )
     )
@@ -79,19 +79,19 @@ class BerlinNightPalette : PolkadotColorsPalette() {
     )
     override val fg = Fg(
         disabled = PolkadotColorsPrimitives.ZincZinc600,
-        error = PolkadotColorsPrimitives.RedRed600,
+        error = PolkadotColorsPrimitives.RedRed400,
         link = PolkadotColorsPrimitives.BlueBlue500,
         linkHover = PolkadotColorsPrimitives.BlueBlue400,
         primary = PolkadotColorsPrimitives.ZincZinc100,
         primaryInverted = PolkadotColorsPrimitives.ZincZinc950,
-        secondary = PolkadotColorsPrimitives.ZincZinc400,
+        secondary = PolkadotColorsPrimitives.ZincZinc300,
         secondaryHover = PolkadotColorsPrimitives.ZincZinc150,
-        secondaryInverted = PolkadotColorsPrimitives.ZincZinc500,
+        secondaryInverted = PolkadotColorsPrimitives.ZincZinc600,
         secondaryInvertedHover = PolkadotColorsPrimitives.NeutralBlack,
         staticWhite = PolkadotColorsPrimitives.NeutralWhite,
         success = PolkadotColorsPrimitives.GreenGreen500,
-        tertiary = PolkadotColorsPrimitives.ZincZinc600,
-        tertiaryInverted = PolkadotColorsPrimitives.ZincZinc400,
+        tertiary = PolkadotColorsPrimitives.ZincZinc400,
+        tertiaryInverted = PolkadotColorsPrimitives.ZincZinc500,
         warning = PolkadotColorsPrimitives.AmberAmber500
     )
     override val focus = Focus(

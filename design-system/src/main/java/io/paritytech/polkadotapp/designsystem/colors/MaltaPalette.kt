@@ -14,7 +14,7 @@ class MaltaPalette : PolkadotColorsPalette() {
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire800,
             topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
-            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise600
+            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise700
         ),
         fg = Avatar.Fg(
             amethyst = PolkadotColorsPrimitives.AdvancedAmethystAmethyst100,
@@ -25,12 +25,12 @@ class MaltaPalette : PolkadotColorsPalette() {
             pearl = PolkadotColorsPrimitives.AdvancedPearlPearl200,
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby100,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire100,
-            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
+            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
             turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise100
         )
     )
     override val bg = Bg(
-        accent = PolkadotColorsPrimitives.BlueBlue500,
+        accent = PolkadotColorsPrimitives.BlueBlue600,
         action = Bg.Action(
             active = PolkadotColorsPrimitives.ZincZinc200,
             disabled = PolkadotColorsPrimitives.AdvancedEmeraldEmerald200,
@@ -49,7 +49,7 @@ class MaltaPalette : PolkadotColorsPalette() {
             tertiaryInvertedHover = PolkadotColorsPrimitives.ZincZinc600
         ),
         illustration = Bg.Illustration(
-            dark = PolkadotColorsPrimitives.AdvancedEmeraldEmerald600,
+            dark = PolkadotColorsPrimitives.AdvancedEmeraldEmerald700,
             darkMuted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald300,
             light = PolkadotColorsPrimitives.AdvancedEmeraldEmerald50,
             lightMuted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald100
@@ -73,13 +73,13 @@ class MaltaPalette : PolkadotColorsPalette() {
             containerInverted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald700,
             main = PolkadotColorsPrimitives.AdvancedEmeraldEmerald100,
             nested = PolkadotColorsPrimitives.AdvancedEmeraldEmerald100,
-            nestedInverted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald500,
+            nestedInverted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald800,
             overlay = PolkadotColorsPrimitives.AlphaBlackBlackAlpha48
         )
     )
     override val fg = Fg(
         disabled = PolkadotColorsPrimitives.AdvancedEmeraldEmerald400,
-        error = PolkadotColorsPrimitives.RedRed600,
+        error = PolkadotColorsPrimitives.RedRed700,
         link = PolkadotColorsPrimitives.AdvancedEmeraldEmerald700,
         linkHover = PolkadotColorsPrimitives.AdvancedEmeraldEmerald800,
         primary = PolkadotColorsPrimitives.AdvancedEmeraldEmerald900,
@@ -89,10 +89,10 @@ class MaltaPalette : PolkadotColorsPalette() {
         secondaryInverted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald50,
         secondaryInvertedHover = PolkadotColorsPrimitives.NeutralNeutral150,
         staticWhite = PolkadotColorsPrimitives.NeutralWhite,
-        success = PolkadotColorsPrimitives.GreenGreen600,
+        success = PolkadotColorsPrimitives.GreenGreen800,
         tertiary = PolkadotColorsPrimitives.AdvancedEmeraldEmerald600,
         tertiaryInverted = PolkadotColorsPrimitives.AdvancedEmeraldEmerald100,
-        warning = PolkadotColorsPrimitives.AmberAmber600
+        warning = PolkadotColorsPrimitives.AmberAmber800
     )
     override val focus = Focus(
         error = PolkadotColorsPrimitives.AlphaRedRedAlpha24,
@@ -112,8 +112,8 @@ class MaltaPalette : PolkadotColorsPalette() {
         primary = PolkadotColorsPrimitives.AdvancedEmeraldEmerald200,
         primaryInverted = PolkadotColorsPrimitives.ZincZinc800,
         secondary = PolkadotColorsPrimitives.AdvancedEmeraldEmerald300,
-        success = PolkadotColorsPrimitives.GreenGreen500,
-        tertiary = PolkadotColorsPrimitives.AdvancedEmeraldEmerald400,
-        warning = PolkadotColorsPrimitives.AmberAmber500
+        success = PolkadotColorsPrimitives.GreenGreen700,
+        tertiary = PolkadotColorsPrimitives.AdvancedEmeraldEmerald600,
+        warning = PolkadotColorsPrimitives.AmberAmber700
     )
 }

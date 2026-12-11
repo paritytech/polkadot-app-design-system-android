@@ -14,7 +14,7 @@ class TokyoPalette : PolkadotColorsPalette() {
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire800,
             topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz600,
-            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise600
+            turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise700
         ),
         fg = Avatar.Fg(
             amethyst = PolkadotColorsPrimitives.AdvancedAmethystAmethyst100,
@@ -25,12 +25,12 @@ class TokyoPalette : PolkadotColorsPalette() {
             pearl = PolkadotColorsPrimitives.AdvancedPearlPearl200,
             ruby = PolkadotColorsPrimitives.AdvancedRubyRuby100,
             sapphire = PolkadotColorsPrimitives.AdvancedSapphireSapphire100,
-            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz100,
+            topaz = PolkadotColorsPrimitives.AdvancedTopazTopaz50,
             turquoise = PolkadotColorsPrimitives.AdvancedTurquoiseTurquoise100
         )
     )
     override val bg = Bg(
-        accent = PolkadotColorsPrimitives.BlueBlue500,
+        accent = PolkadotColorsPrimitives.BlueBlue600,
         action = Bg.Action(
             active = PolkadotColorsPrimitives.ZincZinc200,
             disabled = PolkadotColorsPrimitives.AdvancedRubyRuby200,
@@ -49,7 +49,7 @@ class TokyoPalette : PolkadotColorsPalette() {
             tertiaryInvertedHover = PolkadotColorsPrimitives.ZincZinc600
         ),
         illustration = Bg.Illustration(
-            dark = PolkadotColorsPrimitives.AdvancedRubyRuby600,
+            dark = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             darkMuted = PolkadotColorsPrimitives.AdvancedRubyRuby300,
             light = PolkadotColorsPrimitives.AdvancedRubyRuby50,
             lightMuted = PolkadotColorsPrimitives.AdvancedRubyRuby100
@@ -73,13 +73,13 @@ class TokyoPalette : PolkadotColorsPalette() {
             containerInverted = PolkadotColorsPrimitives.AdvancedRubyRuby700,
             main = PolkadotColorsPrimitives.AdvancedRubyRuby100,
             nested = PolkadotColorsPrimitives.AdvancedRubyRuby100,
-            nestedInverted = PolkadotColorsPrimitives.AdvancedRubyRuby500,
+            nestedInverted = PolkadotColorsPrimitives.AdvancedRubyRuby800,
             overlay = PolkadotColorsPrimitives.AlphaBlackBlackAlpha48
         )
     )
     override val fg = Fg(
         disabled = PolkadotColorsPrimitives.AdvancedRubyRuby300,
-        error = PolkadotColorsPrimitives.RedRed600,
+        error = PolkadotColorsPrimitives.RedRed700,
         link = PolkadotColorsPrimitives.AdvancedRubyRuby700,
         linkHover = PolkadotColorsPrimitives.AdvancedRubyRuby800,
         primary = PolkadotColorsPrimitives.AdvancedRubyRuby900,
@@ -89,10 +89,10 @@ class TokyoPalette : PolkadotColorsPalette() {
         secondaryInverted = PolkadotColorsPrimitives.AdvancedRubyRuby50,
         secondaryInvertedHover = PolkadotColorsPrimitives.NeutralNeutral150,
         staticWhite = PolkadotColorsPrimitives.NeutralWhite,
-        success = PolkadotColorsPrimitives.GreenGreen600,
+        success = PolkadotColorsPrimitives.GreenGreen800,
         tertiary = PolkadotColorsPrimitives.AdvancedRubyRuby600,
         tertiaryInverted = PolkadotColorsPrimitives.AdvancedRubyRuby100,
-        warning = PolkadotColorsPrimitives.AmberAmber600
+        warning = PolkadotColorsPrimitives.AmberAmber800
     )
     override val focus = Focus(
         error = PolkadotColorsPrimitives.AlphaRedRedAlpha24,
@@ -112,8 +112,8 @@ class TokyoPalette : PolkadotColorsPalette() {
         primary = PolkadotColorsPrimitives.AdvancedRubyRuby200,
         primaryInverted = PolkadotColorsPrimitives.ZincZinc800,
         secondary = PolkadotColorsPrimitives.AdvancedRubyRuby300,
-        success = PolkadotColorsPrimitives.GreenGreen500,
-        tertiary = PolkadotColorsPrimitives.AdvancedRubyRuby400,
-        warning = PolkadotColorsPrimitives.AmberAmber500
+        success = PolkadotColorsPrimitives.GreenGreen700,
+        tertiary = PolkadotColorsPrimitives.AdvancedRubyRuby500,
+        warning = PolkadotColorsPrimitives.AmberAmber700
     )
 }
